@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+header {
+  background-color: #000000;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 48px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 80px;
+}
+
+header .logo img {
+  height: 100px;
+  width: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+header .logo h1 {
+  font-size: 1.25rem;
+  color: white;
+  margin: 0;
+  font-weight: 700;
+  display: none;
+}
+
+header nav a {
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: opacity 0.3s ease;
+}
+
+header nav a:visited {
+  color: white;
+}
+
+header nav a:hover {
+  opacity: 0.7;
+}
+
+header nav a .icon {
+  width: 18px;
+  height: 18px;
+  stroke: white;
+  fill: none;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  padding-top: 80px;
+}
+
+.menu-wrapper {
+  max-width: 1200px;
+  margin: 0 auto 80px;
+  padding: 0 24px;
+  transform: translateY(-60px);
+  position: relative;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 32px;
+}
+
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      color: white;
+      background: url('images/background.jpg') center/cover no-repeat;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5); 
+    }
+
+    .hero-content {
+      position: relative;
+      max-width: 700px;
+      margin-left: 80px;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .hero p {
+      margin: 24px 0;
+      font-size: 1.2rem;
+      color: #f0f0f0;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .hero-buttons a {
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .hero-buttons .btn-primary {
+      background-color: #000000;
+      color: white;
+    }
+
+    .hero-buttons .btn-primary:hover {
+      background-color: #000000;
+    }
+
+    .hero-buttons .btn-outline {
+      border: 2px solid white;
+      color: white;
+    }
+
+    .hero-buttons .btn-outline:hover {
+      background-color: white;
+      color: #000000;
+    }
+
+    .content {
+      max-width: 1200px;
+      margin: 0 auto 80px;
+      padding: 0 24px;
+      transform: translateY(-60px);
+      position: relative;
+      z-index: 5;
+    }
+
+    .content h2 {
+      margin-top: 60px;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+    }
+
+    .card h3 {
+      color: #000000;
+      margin-bottom: 16px;
+      font-size: 1.5rem;
+    }
+
+    .card p {
+      margin-bottom: 16px;
+      color: #555;
+    }
+
+    .card ul {
+      list-style: disc;
+      padding-left: 20px;
+      color: #444;
+    }
+
+    footer {
+      background-color: #000000;
+      color: rgb(255, 255, 255);
+      text-align: center;
+      padding: 24px 0;
+    }
+
+    footer p {
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 900px) {
+  .menu-wrapper {
+    grid-template-columns: 1fr;
+    padding: 0 16px;
+  }
+  .menu-sidebar {
+    order: -1;
+    display: block;
+    margin-bottom: 16px;
+  }
+  .menu-sidebar nav ul {
+    flex-direction: row;
+    gap: 12px;
+    overflow-x: auto;
+  }
+  .menu-sidebar nav a {
+    white-space: nowrap;
+    padding: 8px 12px;
+    background: rgba(255,255,255,0.03);
+    border-radius: 8px;
+  }
+}
+

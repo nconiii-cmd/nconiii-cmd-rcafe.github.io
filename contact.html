@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadside Coffee Paranaque</title>
+    <link rel="stylesheet" href="styles-contact.css">
+</head>
+<body>
+    <header>
+        <div class="logo">     
+           <a href="index.html" aria-label="Go to homepage">
+               <img src="images/main_logo.jpg" alt="Roadside Coffee logo">
+           </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+                <li><a href="menu.html">MENU</a></li>
+                <li>
+                    <a href="contact.html" class="contact-link">
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 2v6a2 2 0 0 1-2 2h-3l-2 3 2 2a16 16 0 0 1-7 7l-2-2-3 2v-3a2 2 0 0 1 2-2h6"/>
+                        </svg>
+                        CONTACT
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section class="hero" style="background-image: url('images/pie.jpg');">
+  <div class="hero-content">
+    <div class="card-cta">
+      <h1>Good morning, <br> Find us here</h1>
+      <p>Enter your location below to find our cafe or contact us for delivery</p>
+    </div>
+  </div>
+</section>
+
+<section class="content">
+    <h2>Our Contact Information</h2>
+
+<div class="contact-cards">
+        <div class="card">
+            <h3>Address</h3>
+            <p>Dr Arcadio Santos Ave, Parañaque, 1700 Metro Manila</p>
+            <a href="https://maps.app.goo.gl/bhADsJY46pFswCDk9" target="_blank">View on Google Maps</a>
+        </div>
+
+        <div class="card">
+            <h3>Phone</h3>
+            <p>Cellphone: <a href="tel:+63956419663">0956 641 9663</a></p>
+        </div>
+
+        <div class="card">
+            <h3>Email</h3>
+            <p><a href="mailto:rscafeph@gmail.com">rscafeph@gmail.com</a></p>
+        </div>
+
+        <div class="card">
+            <h3>Social Links</h3>
+            <p>
+                <a href="https://treats.app/roadsidecafe" target="_blank">Treats App: roadside cafe</a><br>
+                <a href="https://www.instagram.com/roadsidecafe.ph" target="_blank">Instagram: @roadsidecafe.ph</a>
+                <a href="https://www.facebook.com/roadsidecafe.sucat" target="_blank">Facebook: roadsidecafe.sucat</a>
+            </p>
+        </div>
+    </div>
+    <div class="card" id="feedback-card" style="margin-top:18px;">
+      <h3>Feedback</h3>
+      <p>Please provide a few details so we can address your concern.</p>
+
+<form id="user-form" aria-label="Contact and demographic form">
+  <div class="pair">
+        <div>
+            <label for="name">Full name (required)</label>
+            <input id="name" name="name" type="text" placeholder="Juan Dela Cruz" required>
+        </div>
+        <div>
+            <label for="email">Email (required)</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+        </div>
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+63 9xx xxx xxxx">
+
+        <label for="age_group">Age group (required)</label>
+        <select id="age_group" name="age_group" required>
+          <option value="">Select age group</option>
+          <option value="under18">Under 18</option>
+          <option value="18-24">18–24</option>
+          <option value="25-34">25–34</option>
+          <option value="35-44">35–44</option>
+          <option value="45plus">45+</option>
+        </select>
+
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender">
+          <option value="">Prefer not to say</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="visit_frequency">Visit frequency</label>
+        <select id="visit_frequency" name="visit_frequency">
+          <option value="">Select</option>
+          <option value="first">First time</option>
+          <option value="weekly">Weekly</option>
+          <option value="monthly">Monthly</option>
+          <option value="rarely">Rarely</option>
+        </select>
+
+        <label for="concern">Type of inquiry (required)</label>
+        <select id="concern" name="concern" required>
+          <option value="">Select concern</option>
+          <option value="general">General inquiry</option>
+          <option value="feedback">Feedback</option>
+          <option value="complaint">Complaint</option>
+          <option value="catering">Catering / Bulk order</option>
+          <option value="jobs">Job application</option>
+        </select>
+
+        <label for="address">Address (optional)</label>
+        <input id="address" name="address" type="text" placeholder="Street, Barangay, City">
+
+        <label for="message">Message / details (required)</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us about your concern..." required></textarea>
+
+        <div style="margin-top:12px;">
+          <button type="submit" class="search-btn">Send</button>
+          <button type="reset" class="search-btn" style="background:#777;margin-left:8px">Reset</button>
+        </div>
+
+        <p id="form-status" aria-live="polite" style="margin-top:10px;color:#9fdf9f;"></p>
+      </form>
+    </div>
+    <div class="search-row">
+        <input id="search-input" class="search-input" placeholder="Enter location or branch name" />
+        <button id="search-btn" type="button" class="search-btn">Search</button>
+    </div>
+  </div>
+            <iframe id="map-frame" src="https://www.google.com/maps?q=Paranaque,Philippines&output=embed" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const input = document.getElementById('search-input');
+        const btn = document.getElementById('search-btn');
+        const iframe = document.getElementById('map-frame');
+
+     if (!iframe) { console.error('Map iframe (#map-frame) not found'); return; }
+
+    const cafeEmbed = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2731.7348191017345!2d121.00078741307995!3d14.469959352172395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397cf1ef40f1a1b%3A0xab4e1f60d26f1673!2sRoadside%20Cafe!5e0!3m2!1sen!2sph!4v1763144827209!5m2!1sen!2sph';
+    const cafeAddress = 'Roadside Cafe, Paranaque, Philippines';
+
+    function updateMap() {
+     const userLocation = (input ? input.value : '').trim();
+
+        if (!userLocation) {
+        iframe.src = cafeEmbed;
+         console.log('Showing cafe embed');
+         return;
+    }
+
+    const origin = encodeURIComponent(userLocation);
+    const destination = encodeURIComponent(cafeAddress);
+    iframe.src = `https://www.google.com/maps/embed/v1/directions?key=AIzaSyDummyKey&origin=${origin}&destination=${destination}&mode=driving`;
+    
+    iframe.src = `https://www.google.com/maps?q=${origin}+to+${destination}&output=embed`;
+    
+    console.log('Showing route from:', userLocation, 'to cafe');
+  }
+    
+     if (btn) btn.addEventListener('click', updateMap);
+     if (input) input.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); updateMap(); }});
+});
+
+  const form = document.getElementById('user-form');
+  const status = document.getElementById('form-status');
+
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      
+      const data = {
+        name: form.name.value.trim(),
+        email: form.email.value.trim(),
+        phone: form.phone.value.trim(),
+        age_group: form.age_group.value,
+        gender: form.gender.value,
+        visit_frequency: form.visit_frequency.value,
+        concern: form.concern.value,
+        address: form.address.value.trim(),
+        message: form.message.value.trim()
+      };
+
+      if (!data.name || !data.email || !data.age_group || !data.concern || !data.message) {
+        status.textContent = 'Please fill in the required fields.';
+        status.style.color = '#f59a9a';
+        return;
+      }
+
+      console.log('Contact form submitted:', data);
+      status.style.color = '#9fdf9f';
+      status.textContent = 'Thank you — your message has been received. We will contact you soon.';
+
+      form.reset();
+    });
+  }
+</script>
+
+</script>
+    <footer>
+        <p>&copy; 2025 Roadside Café. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
